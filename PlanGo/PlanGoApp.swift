@@ -8,9 +8,12 @@
 import SwiftUI
 
 @main
-struct PlanGoApp: App {
-    var body: some Scene {
-        WindowGroup {
+struct PlanGoApp: App
+{
+    var body: some Scene
+    {
+        WindowGroup
+        {
             ContentView()
         }
     }
